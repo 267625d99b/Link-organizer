@@ -1,0 +1,107 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@100;200;300;400;500;600;700;800;900&display=swap');
+
+body {
+  background-color: #f0f4f8;
+  color: #1f1f1f;
+  font-family: "Google Sans Flex", "Google Sans", "Helvetica Neue", sans-serif;
+}
+
+@layer components {
+  .btn-primary {
+    box-sizing: border-box;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 85px;
+    min-height: 40px;
+    background-color: #0b57d0;
+    color: #ffffff;
+    border: 1px solid transparent;
+    border-radius: 100px;
+    padding: 10px 12px;
+    font-size: 14px;
+    font-weight: 500;
+    font-family: "Google Sans Text", Roboto, Helvetica, Arial, sans-serif;
+    text-decoration: none;
+    transition: opacity 0.2s;
+  }
+  .btn-primary:hover {
+    opacity: 0.9;
+  }
+
+  .btn-secondary {
+    box-sizing: border-box;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 85px;
+    min-height: 40px;
+    background-color: transparent;
+    color: #1f1f1f;
+    border: 1px solid #1f1f1f;
+    border-radius: 100px;
+    padding: 10px 12px;
+    font-size: 14px;
+    font-weight: 500;
+    font-family: "Times New Roman";
+    text-decoration: none;
+    transition: background-color 0.2s;
+  }
+  .btn-secondary:hover {
+    background-color: rgba(0,0,0,0.05);
+  }
+
+  .btn-link {
+    color: #444746;
+    font-size: 12px;
+    font-weight: 400;
+    font-family: "Times New Roman";
+    text-decoration: underline;
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+  }
+  .btn-link:hover {
+    color: #1f1f1f;
+  }
+
+  .card {
+    background-color: #ffffff;
+    color: #1f1f1f;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 16px;
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to   { opacity: 1; transform: scale(1); }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideRight {
+  from { transform: translateX(100%); }
+  to   { transform: translateX(0); }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.2s ease-out;
+}
+
+.animate-slideUp {
+  animation: slideUp 0.3s ease-out;
+}
+
+.animate-slideRight {
+  animation: slideRight 0.25s ease-out;
+}
